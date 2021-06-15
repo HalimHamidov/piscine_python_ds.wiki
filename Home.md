@@ -25,6 +25,6 @@ https://youtu.be/c6kPG1RiVpo
 110% Olga's work
 https://github.com/vyhuholl/42_python
 
-Maxim Sinyaev
 
+Maxim Sinyaev
 https://github.com/MaximSinyaev/DataSciencePiscine

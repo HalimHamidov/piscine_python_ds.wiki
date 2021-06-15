@@ -22,6 +22,8 @@ https://projects.intra.42.fr/projects/piscine-python-data-science/projects_users
 
 https://youtu.be/c6kPG1RiVpo
 
+-----------------------------------------------------------
+
 110% Olga's work
 https://github.com/vyhuholl/42_python
 
